@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+
+# .venv\Scripts\activate   
+# python code.py
+# .venv\Scripts\deactivate.bat
